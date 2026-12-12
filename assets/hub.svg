@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360" font-family="Arial, Helvetica, sans-serif" fill="#f6f5fb">
+  <title>DI-ZONE Hub concept with a search field and five planned apps</title>
+  <defs>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="155%">
+      <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#332950" flood-opacity=".25"/>
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#332950" flood-opacity=".15"/>
+    </filter>
+    <linearGradient id="window" x1="0" y1="0" x2=".65" y2="1">
+      <stop stop-color="#302f43"/>
+      <stop offset="1" stop-color="#1e1e2b"/>
+    </linearGradient>
+    <linearGradient id="apricot" x1=".3" y1="0" x2=".7" y2="1">
+      <stop stop-color="#ffb854"/>
+      <stop offset="1" stop-color="#ff5024"/>
+    </linearGradient>
+    <linearGradient id="mint" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#abf29e"/>
+      <stop offset="1" stop-color="#24c396"/>
+    </linearGradient>
+    <linearGradient id="night" x1=".5" y1="0" x2=".5" y2="1">
+      <stop stop-color="#171633"/>
+      <stop offset="1" stop-color="#443579"/>
+    </linearGradient>
+    <linearGradient id="planet" x1=".1" y1="0" x2=".6" y2=".85">
+      <stop stop-color="#fff4d2"/>
+      <stop offset=".45" stop-color="#ffbd92"/>
+      <stop offset="1" stop-color="#f46397"/>
+    </linearGradient>
+    <linearGradient id="lilac" x1=".2" y1="0" x2=".8" y2="1">
+      <stop stop-color="#e5abff"/>
+      <stop offset="1" stop-color="#8152ff"/>
+    </linearGradient>
+    <linearGradient id="azure" x1=".4" y1="0" x2=".6" y2="1">
+      <stop stop-color="#58c4ff"/>
+      <stop offset="1" stop-color="#2652f7"/>
+    </linearGradient>
+    <rect id="tile" x="-28" y="-28" width="56" height="56" rx="14" stroke="#fff" stroke-opacity=".19"/>
+  </defs>
+  <path d="M0 0h600v360H0z" fill="#c7c5e8"/>
+  <rect x="66" y="48" width="468" height="264" rx="14" fill="url(#window)" filter="url(#shadow)"/>
+  <circle cx="90" cy="71" r="5" fill="#fc6443"/>
+  <circle cx="107" cy="71" r="5" fill="#f7b744"/>
+  <circle cx="124" cy="71" r="5" fill="#5abc71"/>
+  <text x="300" y="76" font-size="14" font-weight="bold" letter-spacing="-.3" text-anchor="middle">DI-ZONE Hub</text>
+  <g fill="#afacbe">
+    <circle cx="499" cy="71" r="1.6"/>
+    <circle cx="505" cy="71" r="1.6"/>
+    <circle cx="511" cy="71" r="1.6"/>
+  </g>
+  <path stroke="#464456" d="M66 94h468"/>
+  <rect x="90" y="113" width="420" height="42" rx="10" fill="#191923" fill-opacity=".72" stroke="#514e64"/>
+  <g stroke="#b9b6ca" stroke-width="2" fill="none" stroke-linecap="round">
+    <circle cx="112" cy="133" r="6.5"/>
+    <path d="M117 138l4.5 4.5"/>
+  </g>
+  <text x="133" y="139" font-size="14" fill="#b9b6ca">Search applications</text>
+  <text x="90" y="187" font-size="17" font-weight="bold" letter-spacing="-.45">Planned apps</text>
+  <!-- Student -->
+  <g transform="translate(126 231)">
+    <use href="#tile" fill="url(#apricot)"/>
+    <path fill="#b84518" opacity=".48" d="M-19-3 0-12 19-3V9L3 25h-6L-12 16V3z"/>
+    <path fill="#fff3d2" d="M-12 1 0 6 12 1v8q-12 10-24 0z"/>
+    <path fill="#fff" d="M-21-5 0-14 21-5 0 4z"/>
+    <path stroke="#fff" stroke-width="2.4" stroke-linecap="round" d="M17-4V8"/>
+    <circle cy="9" cx="17" r="2.2" fill="#fff"/>
+  </g>
+  <!-- Axiom -->
+  <g transform="translate(213 231)">
+    <use href="#tile" fill="url(#mint)"/>
+    <path fill="#0c5949" d="M-19 15-2-17h5L19 15H9L0-4-9 15z"/>
+    <path fill="#0e7660" d="m-19 15 17-32h5l2 4-14 28z"/>
+    <path fill="#eaffdf" d="M-10 15 0-1l10 16L0 10z"/>
+  </g>
+  <!-- Orion -->
+  <g transform="translate(300 231)">
+    <use href="#tile" fill="url(#night)"/>
+    <path fill="#fff4d2" d="M-13-19q.4 4 4 4-3.6 0-4 4-.4-4-4-4 3.6 0 4-4M14 10q.3 3 3 3-2.7 0-3 3-.3-3-3-3 2.7 0 3-3"/>
+    <circle cx="-17" cy="17" r="1.1"/>
+    <circle cx="6" cy="-17" r="1"/>
+    <circle cx="19" cy="4" r="1"/>
+    <g transform="rotate(-30)">
+      <ellipse rx="23" ry="5.5" fill="none" stroke="#efe3ff" stroke-width="2"/>
+      <circle r="13" fill="url(#planet)"/>
+      <path d="M-16 4Q0 7.5 16 4" fill="none" stroke="#593779" stroke-opacity=".35" stroke-width="2.2"/>
+      <path d="M-23 0A23 5.5 0 0 0 23 0" fill="none" stroke="#fff5e9" stroke-width="2"/>
+    </g>
+  </g>
+  <!-- Synchro -->
+  <g transform="translate(387 231)">
+    <use href="#tile" fill="url(#lilac)"/>
+    <path fill="#4824a9" d="M17 4c0-7-6-12-14-12S-11-3-11 4s6 12 14 12c3 0 5-.4 7-1.5L17 17l-2-6q2-3 2-7"/>
+    <path fill="#fff" d="M-17-4c0-7 6-12 14-12S11-11 11-4 5 8-3 8c-3 0-5-.4-7-1.5L-17 9l2-6q-2-3-2-7"/>
+    <g fill="#9258e3">
+      <circle cx="-9" cy="-4" r="1.7"/>
+      <circle cx="-3" cy="-4" r="1.7"/>
+      <circle cx="3" cy="-4" r="1.7"/>
+    </g>
+  </g>
+  <!-- Vanguard -->
+  <g transform="translate(474 231)">
+    <use href="#tile" fill="url(#azure)"/>
+    <path fill="#102597" d="M-20-13-7-9 4 11 0 19z"/>
+    <path fill="#a6e7ff" d="M-20-14-8-11 4 10 0 17z"/>
+    <path fill="#fff" d="M0 17-5 9 7-10 20-14z"/>
+    <path fill="#fff" d="M-5-14 0-16 5-14 0-5z"/>
+  </g>
+  <g text-anchor="middle" font-size="13" letter-spacing="-.15">
+    <text x="126" y="281">Student</text>
+    <text x="213" y="281">Axiom</text>
+    <text x="300" y="281">Orion</text>
+    <text x="387" y="281">Synchro</text>
+    <text x="474" y="281">Vanguard</text>
+  </g>
+</svg>

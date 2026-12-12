@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360">
+  <title>Labex programming library terminal concept</title>
+  <defs>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="165%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#243351" flood-opacity=".25"/>
+    </filter>
+  </defs>
+  <path fill="#d4dcea" d="M0 0h600v360H0z"/>
+  <rect x="66" y="48" width="468" height="264" rx="14" fill="#1e202b" filter="url(#shadow)"/>
+  <circle cx="90" cy="71" r="5" fill="#fc6443"/>
+  <circle cx="107" cy="71" r="5" fill="#f7b744"/>
+  <circle cx="124" cy="71" r="5" fill="#5abc71"/>
+  <g font-family="Consolas, Liberation Mono, monospace" fill="#ebeef7" font-size="15">
+    <text x="300" y="76" text-anchor="middle" font-size="14">labex</text>
+    <path d="M66 93H534" stroke="#363845"/>
+    <text x="92" y="128" font-size="18" font-weight="bold" fill="#adcfff">&gt; Labex</text>
+    <text x="92" y="153">Programming Knowledge Library</text>
+    <text x="92" y="195"><tspan fill="#bdadf8">Search:</tspan> vector</text>
+    <text x="92" y="220"><tspan fill="#bdadf8">Language:</tspan> C++</text>
+    <text x="92" y="245" fill="#a1ead2">std::vector&lt;int&gt; numbers = {10, 20, 30};</text>
+    <text x="92" y="284" font-size="18" fill="#adcfff">&gt;</text>
+    <path d="M115 270v16" stroke="#eff0f8" stroke-width="9"/>
+  </g>
+</svg>
