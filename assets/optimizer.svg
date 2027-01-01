@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 360">
-  <title>Breaker display concept for DI-ZONE Optimizer</title>
+  <title>Breaker display concept for Steadyglen Optimizer</title>
   <defs>
     <radialGradient id="bg">
       <stop stop-color="#185542"/><stop offset="1" stop-color="#0f2823"/>

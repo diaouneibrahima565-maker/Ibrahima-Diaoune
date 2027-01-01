@@ -4,9 +4,9 @@ Ibrahima Diaoune’s portfolio of Python desktop applications and C++ developer 
 
 ![In Orbit on desktop](preview.jpg)
 
-## Local preview
+## View the site
 
-Download the repository, extract the ZIP and open `index.html` in a modern browser. The portfolio works offline. Only the links to GitHub require a connection.
+**[Open the interactive portfolio](https://diaouneibrahima565-maker.github.io/Ibrahima-Diaoune/)** in your browser.
 
 Choose **Grid** or **List** to browse the four projects. Open **Labex** and search for `Ninja`, `vector` or `Build Systems`. Use **Next project** to move through the collection or press Escape to close a project.
 
@@ -21,4 +21,4 @@ Choose **Grid** or **List** to browse the four projects. Open **Labex** and sear
 
 The opening illustration pairs a halftone astronaut with a vermilion sun. The project covers are original illustrations with sample content. Inter is hosted locally under the [SIL Open Font License](assets/inter-LICENSE.txt).
 
-This repository contains a static site with no build step or deployment workflow.
+This repository contains a static site with no build step. GitHub Pages publishes it from the root of the `main` branch.
