@@ -19,6 +19,6 @@ Choose **Grid** or **List** to browse the four projects. Open **Labex** and sear
 
 ## Design
 
-The opening illustration pairs a halftone astronaut with a vermilion sun. The project covers are original illustrations with sample content. Inter is hosted locally under the [SIL Open Font License](assets/inter-LICENSE.txt).
+The opening illustration pairs a halftone astronaut with a vermilion sun. The project covers are screenshots of the running apps. The Student calendar shows sample deadlines. Inter is hosted locally under the [SIL Open Font License](assets/inter-LICENSE.txt).
 
 This repository contains a static site with no build step. GitHub Pages publishes it from the root of the `main` branch.
